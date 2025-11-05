@@ -40,7 +40,7 @@ export function CreatorCard({
       </div>
       
       <CardContent className={cn("relative", isMobile ? "pt-8 p-4" : "pt-12 p-6")}>
-        <div className={cn("absolute left-4 md:left-6", isMobile ? "-top-6" : "-top-8")}>
+        <div className={cn("absolute left-4 md:left-6 z-10", isMobile ? "-top-6" : "-top-8")}>
           <div className="relative">
             <img 
               src={avatar} 
